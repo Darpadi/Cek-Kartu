@@ -1,0 +1,6 @@
+{
+  "name": "Portal Aktivasi Try Out TKA - SMP Negeri 1 Gegesik",
+  "description": "Portal pencarian kode aktivasi dan status peserta Try Out TKA SMP Negeri 1 Gegesik berbasis NIS secara instan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
